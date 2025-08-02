@@ -56,11 +56,11 @@
 
 #### Visualizations
 
-![cohort_analysis](images\2_cohort_analysis_2.png)
+![cohort_analysis](images/2_cohort_analysis_2.png)
 
 *Average Customer Revenue by Cohort Year*
 
-![cohort_analysis](images\2_cohort_analysis.png)
+![cohort_analysis](images/2_cohort_analysis.png)
 
 *Cohort Revenue and Customer Count by First Purchase Year*
 
@@ -115,7 +115,7 @@ Calculated customer-specific metrics
 
 #### Visualization
 
-![retention_analysis](images\3_retention_analysis.png)
+![retention_analysis](images/3_retention_analysis.png)
 
 *Total Customer Retention and Churn by Cohort Year*
 
