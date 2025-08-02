@@ -155,5 +155,5 @@ Retention as a KPI
 ### Technical Details
 
 1. **Database**: PostgreSQL
-2. **Analysis Tools**: PostgreSQL, Dbeaver
+2. **Analysis Tools**: PostgreSQL, Dbeaver, PGAdmin
 3. **Visualization**: ChatGPT
